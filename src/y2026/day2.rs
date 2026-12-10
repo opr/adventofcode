@@ -1,6 +1,4 @@
-use itertools::Itertools;
 use crate::input_reader::input_reader::read_input_for_day;
-
 pub fn task() {
     let input = read_input_for_day( 2026, 2, false );
 
@@ -57,7 +55,7 @@ pub fn task_2( input: String ) -> usize {
             }
             continue;
         }
-        let next_best_instruction_index = instructions.iter().find_position(|f| f == &&curr).unwrap().0;
+        let next_best_instruction_index = instructions.iter().position(|f| f == &curr).unwrap();
         new_program.extend(instructions
             .drain(next_best_instruction_index..next_best_instruction_index + count_next_best_instruction)
         );

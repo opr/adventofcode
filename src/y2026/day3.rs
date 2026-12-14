@@ -1,6 +1,6 @@
 use std::collections::HashSet;
 use itertools::Itertools;
-use pathfinding::num_traits::{abs, ToPrimitive};
+use pathfinding::num_traits::{ToPrimitive};
 use crate::updated_grid_utils::updated_grid_utils::{Grid, Cell};
 use crate::input_reader::input_reader::read_input_for_day;
 

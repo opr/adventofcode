@@ -8,7 +8,12 @@ pub fn task() {
     let p1 = task_1(input.clone());
     let end = std::time::Instant::now();
 
+    let p2start = std::time::Instant::now();
+    let p2 = task_2(input.clone());
+    let p2end = std::time::Instant::now();
+
     println!("Part 1: {:?} took {:?}", p1, end-start);
+    println!("Part 2: {:?} took {:?}", p2, p2end-p2start);
 }
 
 pub fn task_1( input: String ) -> usize {
@@ -30,6 +35,9 @@ pub fn task_1( input: String ) -> usize {
         }
     }
     total_size
+}
+pub fn task_2( input: String ) -> usize {
+    task_1(input.replace("\n", ""))
 }
 
 pub fn compare_chunks(input: &Vec::<char>, size: usize) -> bool {
